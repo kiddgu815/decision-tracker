@@ -1,0 +1,32 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#EFE7DA"/>
+  <rect x="0" y="0" width="1200" height="720" fill="url(#paint0_linear)"/>
+  <circle cx="980" cy="148" r="168" fill="#D8E7D2"/>
+  <circle cx="260" cy="620" r="210" fill="#E6D4BB"/>
+
+  <defs>
+    <linearGradient id="paint0_linear" x1="120" y1="84" x2="1092" y2="664" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6EFE4"/>
+      <stop offset="1" stop-color="#ECE4D6"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#6A5D4D" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#cardShadow)">
+    <rect x="150" y="130" width="900" height="460" rx="30" fill="#FFFDF7"/>
+  </g>
+
+  <text x="216" y="244" fill="#24332B" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700">我没有做会议纪要助手</text>
+  <text x="216" y="320" fill="#24332B" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700">而是给飞书做了一个</text>
+  <text x="216" y="396" fill="#9B5A2E" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700">“决策追踪官”</text>
+
+  <text x="220" y="478" fill="#5A6472" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="26">飞书 CLI + Codex + Skill + GitHub</text>
+  <text x="220" y="518" fill="#5A6472" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="26">把那些会后最容易散掉的决定，重新拢到一起</text>
+
+  <g>
+    <rect x="802" y="446" width="164" height="40" rx="20" fill="#24332B"/>
+    <text x="840" y="472" fill="#F7F3EA" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">决策追踪官</text>
+  </g>
+</svg>

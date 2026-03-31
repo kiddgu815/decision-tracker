@@ -1,0 +1,59 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="24" fill="#F3F5F7"/>
+  <text x="72" y="88" fill="#16202A" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="40" font-weight="700">“决策台账”示意图</text>
+  <text x="72" y="126" fill="#5B6978" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="20">如果你还没做出真实的 Bitable，这张图可以先当文章里的落地示意。</text>
+
+  <rect x="72" y="168" width="1056" height="520" rx="24" fill="#FFFFFF" stroke="#D7DEE5"/>
+  <rect x="72" y="168" width="1056" height="72" rx="24" fill="#24332B"/>
+  <text x="104" y="213" fill="#F7F5EF" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">决策台账</text>
+
+  <rect x="96" y="266" width="190" height="52" rx="12" fill="#EEF2F5"/>
+  <rect x="296" y="266" width="250" height="52" rx="12" fill="#EEF2F5"/>
+  <rect x="556" y="266" width="140" height="52" rx="12" fill="#EEF2F5"/>
+  <rect x="706" y="266" width="130" height="52" rx="12" fill="#EEF2F5"/>
+  <rect x="846" y="266" width="130" height="52" rx="12" fill="#EEF2F5"/>
+  <rect x="986" y="266" width="118" height="52" rx="12" fill="#EEF2F5"/>
+
+  <text x="118" y="299" fill="#3C4A57" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">标题</text>
+  <text x="318" y="299" fill="#3C4A57" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">摘要</text>
+  <text x="578" y="299" fill="#3C4A57" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">负责人</text>
+  <text x="728" y="299" fill="#3C4A57" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">状态</text>
+  <text x="868" y="299" fill="#3C4A57" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">风险</text>
+  <text x="1008" y="299" fill="#3C4A57" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">下次回看</text>
+
+  <g>
+    <rect x="96" y="340" width="1008" height="72" rx="16" fill="#FAFCFD"/>
+    <text x="118" y="382" fill="#22303C" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="18">年付方案先上</text>
+    <text x="318" y="382" fill="#52606D" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="17">评审会上已经拍板</text>
+    <text x="578" y="382" fill="#22303C" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="17">Mia</text>
+    <rect x="706" y="354" width="98" height="32" rx="16" fill="#DCEBD7"/>
+    <text x="728" y="375" fill="#274931" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">推进中</text>
+    <rect x="846" y="354" width="78" height="32" rx="16" fill="#F7E7BA"/>
+    <text x="866" y="375" fill="#7A5412" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">中</text>
+    <text x="1000" y="382" fill="#22303C" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="17">4 月 8 日</text>
+  </g>
+
+  <g>
+    <rect x="96" y="430" width="1008" height="72" rx="16" fill="#FAFCFD"/>
+    <text x="118" y="472" fill="#22303C" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="18">销售 deck 重写</text>
+    <text x="318" y="472" fill="#52606D" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="17">负责人有了，但日期还没补</text>
+    <text x="578" y="472" fill="#22303C" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="17">Leo</text>
+    <rect x="706" y="444" width="108" height="32" rx="16" fill="#E3ECFA"/>
+    <text x="726" y="465" fill="#2E4D83" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">观察中</text>
+    <rect x="846" y="444" width="78" height="32" rx="16" fill="#F7E7BA"/>
+    <text x="866" y="465" fill="#7A5412" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">中</text>
+    <text x="1000" y="472" fill="#22303C" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="17">4 月 5 日</text>
+  </g>
+
+  <g>
+    <rect x="96" y="520" width="1008" height="72" rx="16" fill="#FAFCFD"/>
+    <text x="118" y="562" fill="#22303C" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="18">合作方上线清单</text>
+    <text x="318" y="562" fill="#52606D" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="17">会上很急，但到现在还没人接</text>
+    <text x="578" y="562" fill="#22303C" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="17">-</text>
+    <rect x="706" y="534" width="126" height="32" rx="16" fill="#FCE1DD"/>
+    <text x="720" y="555" fill="#8A352D" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">缺负责人</text>
+    <rect x="846" y="534" width="78" height="32" rx="16" fill="#F5D2CE"/>
+    <text x="866" y="555" fill="#8A352D" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">高</text>
+    <text x="1000" y="562" fill="#22303C" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif" font-size="17">4 月 2 日</text>
+  </g>
+</svg>

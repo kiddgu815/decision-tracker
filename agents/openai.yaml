@@ -1,0 +1,7 @@
+interface:
+  display_name: "决策追踪官"
+  short_description: "把飞书里的决定变成台账、任务和提醒。"
+  default_prompt: "使用 $decision-tracker 把这份更新整理成飞书里的决策台账，并标出还缺负责人的事项。"
+
+policy:
+  allow_implicit_invocation: true
